@@ -11,8 +11,13 @@
 {{- end }}
 
 {{- $all := .RegularPages.ByDate.Reverse }}
-{{- $current := where $all "Params.earlier" "!=" true }}
-{{- $earlier := where $all "Params.earlier" true }}
+{{- /* Pre-PhD Research: every published article plus pages marked `earlier: true`.
+       Publications keeps only accepted papers. */ -}}
+{{- $current := slice }}
+{{- $prePub := slice }}
+{{- range where $all "Params.earlier" "!=" true }}{{ if eq (partial "paper_status.html" .).key "published" }}{{ $prePub = $prePub | append . }}{{ else }}{{ $current = $current | append . }}{{ end }}{{ end }}
+{{- $earlier := $prePub }}
+{{- range where $all "Params.earlier" true }}{{ $earlier = $earlier | append . }}{{ end }}
 
 {{- /* Publications (accepted first, then published); Under Review (R&R first, then
        submitted), with the status line under each title; Working Papers, limited to
@@ -20,7 +25,7 @@
        pages and stay in the CV, but are not listed here.
        Status membership comes only from partials/paper_status.html. */ -}}
 {{- $sections := slice
-  (dict "id" "publications"   "title" "Publications"   "statuses" (slice "accepted" "published")          "selectedOnly" false)
+  (dict "id" "publications"   "title" "Publications"   "statuses" (slice "accepted")          "selectedOnly" false)
   (dict "id" "under-review"   "title" "Under Review"   "statuses" (slice "revise_resubmit" "submitted")   "selectedOnly" false)
   (dict "id" "working-papers" "title" "Working Papers" "statuses" (slice "working_paper")                "selectedOnly" true)
 }}
@@ -41,7 +46,7 @@
 
 <nav class="pub-toc" aria-label="Research sections">
   {{- range $sec := $sections }}{{ if index $buckets $sec.id }}<a href="#{{ $sec.id }}">{{ $sec.title }}</a>{{ end }}{{ end }}
-  {{- if $earlier }}<a href="#earlier">Earlier Research</a>{{ end }}
+  {{- if $earlier }}<a href="#earlier">Pre-PhD Research</a>{{ end }}
 </nav>
 
 <div class="pub-controls" role="group" aria-label="Filter papers">
@@ -66,8 +71,7 @@
 
 {{- if $earlier }}
 <section class="pub-section pub-section--earlier" id="earlier">
-  <h2 class="pub-section-title">Earlier Research</h2>
-  <p class="pub-section-note">Earlier articles, kept here and in the CV.</p>
+  <h2 class="pub-section-title">Pre-PhD Research</h2>
   <ul class="pub-list">
     {{- range $earlier }}{{ partial "pub_item.html" . }}{{ end }}
   </ul>
