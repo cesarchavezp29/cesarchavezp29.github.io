@@ -7,8 +7,16 @@
 {{- $items := slice }}
 {{- with try (resources.GetRemote $url) }}
   {{- with .Err }}
-    {{- warnf "substack_feed: could not fetch %s: %s" $url . }}
+    {{- warnf "substack_feed: could not fetch %s, using the saved copy: %s" $url . }}
   {{- else with .Value }}
+    {{- $data := . | transform.Unmarshal }}
+    {{- with $data.channel.item }}{{ $items = first $limit . }}{{ end }}
+  {{- end }}
+{{- end }}
+{{- if not $items }}
+  {{- /* Substack refuses requests from GitHub's build servers, so fall back to the
+         copy saved in assets/substack/feed.xml (refresh it with scripts/update_substack_feed.sh). */ -}}
+  {{- with resources.Get "substack/feed.xml" }}
     {{- $data := . | transform.Unmarshal }}
     {{- with $data.channel.item }}{{ $items = first $limit . }}{{ end }}
   {{- end }}
