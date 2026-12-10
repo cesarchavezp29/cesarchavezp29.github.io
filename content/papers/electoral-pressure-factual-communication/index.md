@@ -3,7 +3,7 @@ topic: "Political Economy of Information"
 title: "Electoral Pressure and Factual Communication: Evidence from U.S. House Primaries"
 date: 2026-11-18
 status: "submitted"
-journal: "Political Communication"
+journal: "American Politics Research"
 tags: ["electoral pressure","primary elections","political communication","factual claims","misinformation","language models"]
 author: "Carlos César Chávez Padilla"
 description: "How electoral pressure changes the factual content of what U.S. House incumbents say in public during partisan primaries."
@@ -32,4 +32,4 @@ Electoral Pressure, Primary Elections, Political Communication, Factual Claims, 
 
 ##### Citation
 
-Chávez Padilla, Carlos César. 2026. "Electoral Pressure and Factual Communication: Evidence from U.S. House Primaries." Under review, *Political Communication*.
+Chávez Padilla, Carlos César. 2026. "Electoral Pressure and Factual Communication: Evidence from U.S. House Primaries." Under review, *American Politics Research*.

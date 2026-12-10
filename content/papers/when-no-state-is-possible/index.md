@@ -3,7 +3,7 @@ topic: "Political Economy"
 title: "When No State Is Possible: Credibility, Coercion, and the Limits of Extraction"
 date: 2026-09-04
 status: "submitted"
-journal: "Journal of Politics"
+journal: "Journal of Theoretical Politics"
 tags: ["state capacity","coercion","extraction","political economy theory","resources"]
 author: "Carlos César Chávez Padilla"
 description: "A theory of the limits of state extraction when the coercive apparatus that represses is also the apparatus that can depose the ruler."
@@ -32,4 +32,4 @@ State Capacity, Coercion, Extraction, Natural Resources, Political Economy Theor
 
 ##### Citation
 
-Chávez Padilla, Carlos César. 2026. "When No State Is Possible: Credibility, Coercion, and the Limits of Extraction." Under review, *Journal of Politics*.
+Chávez Padilla, Carlos César. 2026. "When No State Is Possible: Credibility, Coercion, and the Limits of Extraction." Under review, *Journal of Theoretical Politics*.

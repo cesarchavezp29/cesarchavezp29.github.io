@@ -4,6 +4,9 @@ title: "Domestic Violence, Labor Market, And Minimum Wage: Theory And Evidence f
 date: 2023-01-01
 status: "published"
 journal: "Review of Economics"
+volume: "74"
+issue: "3"
+doi: "10.1515/roe-2023-0013"
 tags: ["labor economics","domestic violence","minimum wage","Peru","gender"]
 author: "Carlos César Chávez Padilla"
 description: "Theory and evidence on minimum wage and domestic violence"
@@ -18,7 +21,8 @@ editPost:
 
 ##### Download
 
-+ [Paper (SSRN)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4224811)
++ [Journal article (DOI)](https://doi.org/10.1515/roe-2023-0013)
++ [Working paper (SSRN)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4224811)
 
 ---
 

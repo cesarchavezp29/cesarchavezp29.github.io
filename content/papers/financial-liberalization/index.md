@@ -4,6 +4,9 @@ title: "Estimating The Effects Of Financial Liberalization On Governability And 
 date: 2024-11-01
 status: "published"
 journal: "Foreign Trade Review"
+volume: "59"
+issue: "4"
+doi: "10.1177/00157325231173209"
 tags: ["finance","liberalization","political economy","stability"]
 author: "Carlos César Chávez Padilla"
 description: "Financial liberalization effects on governability and social stability"
@@ -18,7 +21,8 @@ editPost:
 
 ##### Download
 
-+ [Paper (SSRN)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4224815)
++ [Journal article (DOI)](https://doi.org/10.1177/00157325231173209)
++ [Working paper (SSRN)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4224815)
 
 ---
 
