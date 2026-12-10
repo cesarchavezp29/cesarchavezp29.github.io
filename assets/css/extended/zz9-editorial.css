@@ -14,14 +14,14 @@
   --ink:      #14213d;
   --muted:    #6b6f78;          /* metadata */
   --hairline: #e8e3d8;
-  --accent:   #7a1f2b;          /* garnet: links only */
-  --accent-dark: #5c1620;
-  --accent-soft: #f4ece4;
-  --accent-gold: #7a1f2b;       /* gold retired: alias to garnet */
+  --accent:   #2c5d8f;          /* muted blue: links only */
+  --accent-dark: #1f4670;
+  --accent-soft: #edf2f7;
+  --accent-gold: #2c5d8f;       /* gold retired: alias to accent */
   --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
   --sans:  "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
-  --main-width: 860px;
-  --nav-width: 860px;
+  --main-width: 1280px;
+  --nav-width: 1280px;
 }
 .dark {
   --theme: #15192b;
@@ -32,10 +32,10 @@
   --muted: #9ea2b0;
   --hairline: #2c3354;
   --border: #2c3354;
-  --accent: #df9aa4;
-  --accent-dark: #c9808b;
-  --accent-soft: #241f33;
-  --accent-gold: #df9aa4;
+  --accent: #9cbde0;
+  --accent-dark: #82a7cf;
+  --accent-soft: #1d2740;
+  --accent-gold: #9cbde0;
 }
 
 body {
@@ -182,23 +182,42 @@ a.pub-title:hover { color: var(--accent) !important; text-decoration: none; }
 .home { margin-top: 1.2rem; }
 .home-intro {
   display: flex;
-  gap: 1.6rem;
-  align-items: flex-start;
-  margin-bottom: 2.6rem;
+  justify-content: center;
+  gap: 3rem;
+  align-items: center;
+  margin: 3.5rem 0 3rem;
 }
 .home-photo {
-  width: 112px;
-  height: 112px;
-  flex: 0 0 112px;
-  border-radius: 50%;
+  width: 480px;
+  height: 480px;
+  flex: 0 0 480px;
+  border-radius: 6px;
   object-fit: cover;
 }
-.home-name { font-size: 1.9rem; margin: 0; line-height: 1.2; }
-.home-tagline { color: var(--muted); margin: 0.25rem 0 0.15rem; font-size: 1rem; }
-.home-fields { color: var(--ink); margin: 0 0 0.8rem; font-size: 0.95rem; letter-spacing: 0.01em; }
-.home-bio { font-size: 1rem; }
+.home-name { font-size: 3rem; margin: 0; line-height: 1.1; }
+.home-tagline { color: var(--content); margin: 0.6rem 0 0.3rem; font-size: 1.3rem; }
+.home-fields { color: var(--muted); margin: 0 0 1.2rem; font-size: 1.2rem; letter-spacing: 0.01em; }
+.home-bio { font-size: 1.3rem; line-height: 1.6; }
+.home-intro-text { flex: 0 1 500px; }
+.home-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid var(--hairline);
+  border-bottom: 1px solid var(--hairline);
+  margin: 0 0 2.8rem;
+}
+.home a.home-tab {
+  display: block;
+  padding: 1rem 1.2rem 1.05rem;
+  border-left: 1px solid var(--hairline);
+  color: var(--content);
+}
+.home a.home-tab:first-child { border-left: 0; padding-left: 0; }
+.home a.home-tab:hover { text-decoration: none; background: var(--accent-soft); }
+.home-tab-name { display: block; font-family: var(--serif); font-size: 1.4rem; font-weight: 600; color: var(--accent); }
+.home-tab-note { display: block; font-size: 1.02rem; color: var(--muted); margin-top: 0.2rem; line-height: 1.4; }
 .home-bio p { margin: 0 0 0.6rem; }
-.home-links { font-size: 0.95rem; margin: 0.6rem 0 0; }
+.home-links { font-size: 1.2rem; margin: 0.9rem 0 0; }
 .home-block { margin: 0 0 2.4rem; }
 .home-block-title {
   font-size: 1.35rem;
@@ -230,10 +249,21 @@ a.pub-title:hover { color: var(--accent) !important; text-decoration: none; }
 /* ---- Motion off: the old reveal/count-up classes stay inert ---- */
 .reveal, .js .reveal { opacity: 1 !important; transform: none !important; }
 
+/* ---- Wide screens: larger type so the column does not look sparse */
+@media (min-width: 1800px) {
+  body { font-size: 18px; }
+  #menu a { font-size: 1.05rem; }
+  .home-photo { width: 550px; height: 550px; flex-basis: 550px; }
+  .home-intro-text { flex-basis: 560px; }
+}
+
 /* ---- Phone width ------------------------------------------------ */
 @media (max-width: 640px) {
-  .home-intro { flex-direction: column; gap: 1rem; }
-  .home-photo { width: 88px; height: 88px; flex-basis: 88px; }
+  .home-intro { flex-direction: column; align-items: flex-start; gap: 1rem; }
+  .home-photo { width: 160px; height: 160px; flex-basis: 160px; }
+  .home-name { font-size: 2rem; }
+  .home-tabs { grid-template-columns: repeat(2, 1fr); }
+  .home a.home-tab:nth-child(3) { border-left: 0; padding-left: 0; }
   .pub-controls { flex-direction: column; }
   .pub-select { max-width: none; }
 }

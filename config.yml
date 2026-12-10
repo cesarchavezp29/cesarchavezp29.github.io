@@ -113,12 +113,25 @@ params:
     profileMode:
           enabled: true
           title: Carlos César Chávez Padilla
-          subtitle: "I am a Research Professional at CEHD at the University of Chicago. I hold an MA in Public Policy from the Harris School of Public Policy. My research focuses on macroeconomics, political economy, and identification."
-          tagline: "Research Professional · University of Chicago"
+          subtitle: "At CEHD I study how children's cognitive skills and personality relate to their economic preferences. Before joining the Center, I was a pre-doctoral fellow at Georgetown University and spent three years as a research analyst at the International Monetary Fund. I hold an MA in Public Policy from the Harris School at the University of Chicago and a BA in Economics from Universidad Nacional Mayor de San Marcos. My research covers macroeconomics, political economy and identification."
+          tagline: "Research Professional, Center for the Economics of Human Development, University of Chicago"
           fields: "Macroeconomics · Political Economy · Identification"
           imageUrl: "picture.jpeg"
           imageWidth: 200
           imageHeight: 200
+          tabs:
+            - name: Research
+              url: papers/
+              note: "Publications, papers under review and working papers"
+            - name: Data & Tools
+              url: tools/
+              note: "Open data platforms and research software"
+            - name: Writing
+              url: writing/
+              note: "Essays on economics and econometric methods"
+            - name: CV
+              url: cv/
+              note: "Education, experience and presentations"
           buttons:
             - name: Research
               url: papers/

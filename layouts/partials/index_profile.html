@@ -7,7 +7,7 @@
   <header class="home-intro">
     <img class="home-photo" draggable="false" loading="eager"
          src="{{ (.imageUrl | default "picture.jpeg") | absURL }}"
-         alt="{{ .title | default site.Title }}" width="112" height="112" />
+         alt="{{ .title | default site.Title }}" width="240" height="240" />
     <div class="home-intro-text">
       <h1 class="home-name">{{ .title | default site.Title | markdownify }}</h1>
       {{- with .tagline }}<p class="home-tagline">{{ . | markdownify }}</p>{{ end }}
@@ -18,41 +18,13 @@
       </p>
     </div>
   </header>
+  {{- with .tabs }}
+  <nav class="home-tabs" aria-label="Sections">
+    {{- range . }}
+    <a class="home-tab" href="{{ .url | relURL }}"><span class="home-tab-name">{{ .name }}</span><span class="home-tab-note">{{ .note }}</span></a>
+    {{- end }}
+  </nav>
+  {{- end }}
   {{- end }}
 
-  {{- $papers := where site.RegularPages "Section" "papers" }}
-  {{- $selected := sort (where $papers "Params.featured" true) "Params.featuredRank" }}
-  {{- with $selected }}
-  <section class="home-block">
-    <h2 class="home-block-title">Selected Research</h2>
-    <ul class="pub-list pub-list--selected">
-      {{- range . }}
-      {{- $coauthors := slice }}
-      {{- if reflect.IsSlice .Params.author }}{{ range .Params.author }}{{ if ne . $me }}{{ $coauthors = $coauthors | append . }}{{ end }}{{ end }}{{ end }}
-      <li class="pub-item">
-        <a class="pub-title" href="{{ .Permalink }}">{{ .Title }}</a>
-        {{- with $coauthors }}<div class="pub-authors">with {{ delimit . ", " " and " }}</div>{{ end }}
-        <div class="pub-venue">{{ partial "paper_venue.html" . }}&nbsp;&middot;&nbsp;{{ .Date.Format "2006" }}</div>
-        <div class="pub-links">
-          {{- with .Params.pdf }}<a href="{{ . | relURL }}">PDF</a><span aria-hidden="true">&middot;</span>{{ else }}{{ with .Params.editPost }}<a href="{{ .URL }}"{{ if hasPrefix .URL "http" }} rel="noopener" target="_blank"{{ end }}>{{ .Text }}</a><span aria-hidden="true">&middot;</span>{{ end }}{{ end }}
-          <a href="{{ .Permalink }}">Abstract</a>
-        </div>
-      </li>
-      {{- end }}
-    </ul>
-    <p class="home-more"><a href="{{ "papers/" | relURL }}">View all research &rarr;</a></p>
-  </section>
-  {{- end }}
-
-  <section class="home-block">
-    <h2 class="home-block-title">Other Work</h2>
-    <p class="home-other">
-      <a href="{{ "papers/#publications" | relURL }}">Publications</a><span aria-hidden="true">&middot;</span>
-      <a href="{{ "papers/#working-papers" | relURL }}">Working Papers</a><span aria-hidden="true">&middot;</span>
-      <a href="{{ "writing/" | relURL }}">Essays &amp; Public Writing</a><span aria-hidden="true">&middot;</span>
-      <a href="{{ "teaching/" | relURL }}">Teaching</a>
-    </p>
-  </section>
-
-  {{ partial "recognition.html" . }}
 </div>
