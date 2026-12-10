@@ -5,8 +5,8 @@
    ============================================================= */
 
 :root {
-  --theme:    #fdfbf7;          /* warm white */
-  --entry:    #fdfbf7;
+  --theme:    #ffffff;          /* white */
+  --entry:    #ffffff;
   --primary:  #14213d;          /* very dark navy: titles */
   --content:  #2b2f38;          /* body text */
   --secondary:#6b6f78;
@@ -54,6 +54,16 @@ body {
   max-width: calc(var(--main-width) + var(--gap, 24px) * 2);
 }
 .nav { max-width: calc(var(--nav-width) + var(--gap, 24px) * 2); }
+
+/* ---- Inner pages sit on the left; the homepage stays centred ---- */
+body:not(:has(.home)) .main,
+body:not(:has(.home)) .nav,
+body:not(:has(.home)) .footer {
+  margin-left: clamp(0px, 4vw, 96px);
+  margin-right: auto;
+}
+body:not(:has(.home)) .footer { text-align: left; }
+body:not(:has(.home)) .footer-links { justify-content: flex-start; }
 
 /* ---- Header / menu ---------------------------------------- */
 .logo a { font-family: var(--serif); font-weight: 600; color: var(--ink); }
