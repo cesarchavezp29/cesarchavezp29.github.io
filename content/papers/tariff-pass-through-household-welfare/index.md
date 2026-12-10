@@ -3,7 +3,7 @@ topic: "International Trade"
 title: "What Reaches the Household: Tariff Pass-Through, Welfare and Calories in Peru, 2007–2012"
 date: 2026-11-11
 status: "submitted"
-journal: "World Development"
+journal: "Food Policy"
 tags: ["international trade","tariffs","pass-through","household welfare","calories","Peru"]
 author: "Carlos César Chávez Padilla"
 description: "How far Peru's 2007–2011 tariff cuts reached household budgets, and how retail pass-through shapes who gains from trade reform."
@@ -14,7 +14,7 @@ summary: "Retail pass-through of border price movements averages 0.34 across eig
 
 ##### Status
 
-Under review, *World Development*.
+Under review, *Food Policy*.
 
 ---
 
@@ -38,4 +38,4 @@ Trade Liberalization, Pass-Through, Household Welfare, Calories, Peru
 
 ##### Citation
 
-Chávez Padilla, Carlos César. 2026. "What Reaches the Household: Tariff Pass-Through, Welfare and Calories in Peru, 2007–2012." Under review, *World Development*.
+Chávez Padilla, Carlos César. 2026. "What Reaches the Household: Tariff Pass-Through, Welfare and Calories in Peru, 2007–2012." Under review, *Food Policy*.
