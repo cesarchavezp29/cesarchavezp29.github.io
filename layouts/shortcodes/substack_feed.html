@@ -1,0 +1,27 @@
+{{- /* Latest essays from the Substack RSS feed, fetched at build time. The deploy
+       workflow also runs on a daily schedule, so a new essay appears here within a
+       day without a commit. If the feed cannot be fetched, the build still succeeds
+       and the page links to the Substack archive. */ -}}
+{{- $url := .Get "url" | default "https://carloschavezp29.substack.com/feed" }}
+{{- $limit := int (.Get "limit" | default "20") }}
+{{- $items := slice }}
+{{- with try (resources.GetRemote $url) }}
+  {{- with .Err }}
+    {{- warnf "substack_feed: could not fetch %s: %s" $url . }}
+  {{- else with .Value }}
+    {{- $data := . | transform.Unmarshal }}
+    {{- with $data.channel.item }}{{ $items = first $limit . }}{{ end }}
+  {{- end }}
+{{- end }}
+{{- if $items }}
+<ul class="essay-list essay-list--feed">
+  {{- range $items }}
+  <li class="essay">
+    <a class="essay-title" href="{{ .link }}" rel="noopener" target="_blank">{{ .title | plainify }}</a>
+    <p class="essay-note">{{ (time.AsTime .pubDate).Format "January 2, 2006" }}{{ with .description }}{{ with trim (. | plainify) " " }} &middot; {{ . }}{{ end }}{{ end }}</p>
+  </li>
+  {{- end }}
+</ul>
+{{- else }}
+<p class="essay-note">The latest essays are on <a href="https://carloschavezp29.substack.com/archive" rel="noopener" target="_blank">Substack</a>.</p>
+{{- end }}

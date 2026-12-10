@@ -236,7 +236,9 @@ a.pub-title:hover { color: var(--accent) !important; text-decoration: none; }
 
 /* ---- Writing --------------------------------------------------- */
 .writing-intro { color: var(--muted); }
-.essay-list { list-style: none; margin: 1.4rem 0 0; padding: 0; }
+.post-content h2.writing-section { font-size: 1.35rem; padding-bottom: 0.35rem; border-bottom: 1px solid var(--hairline); margin: 2rem 0 1.1rem; }
+.post-content ul.essay-list, .essay-list { list-style: none; margin: 1.4rem 0 0; padding: 0; }
+.post-content ul.essay-list li { margin-left: 0; }
 .essay { margin: 0 0 1.4rem; }
 .essay-title { font-family: var(--serif); font-size: 1.16rem; font-weight: 600; color: var(--ink) !important; }
 .essay-title:hover { color: var(--accent) !important; text-decoration: none !important; }

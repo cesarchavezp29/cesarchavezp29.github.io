@@ -177,3 +177,8 @@ markup:
         endLevel: 2
         ordered: false
         startLevel: 2
+
+caches:
+    getresource:
+        dir: :cacheDir/:project
+        maxAge: 1h

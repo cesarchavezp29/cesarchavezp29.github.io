@@ -7,6 +7,12 @@ description: "Essays on economic reasoning, causal inference, and the history of
 
 <p class="writing-intro">Essays on economic reasoning, causal inference, and the history of economic thought, published on <a href="https://carloschavezp29.substack.com" rel="noopener" target="_blank">Substack</a>.</p>
 
+<h2 class="writing-section">Latest Essays</h2>
+
+{{< substack_feed limit="5" >}}
+
+<h2 class="writing-section">Essays Discussed Elsewhere</h2>
+
 <ul class="essay-list">
 <li class="essay">
   <a class="essay-title" href="https://carloschavezp29.substack.com/p/on-causality" rel="noopener" target="_blank">On Causality: A History of How Economics Learned to Think About Cause and Effect</a>
