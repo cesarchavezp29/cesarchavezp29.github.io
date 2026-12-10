@@ -9,9 +9,6 @@ description: "Curriculum Vitae of Carlos César Chávez Padilla"
 
 <small>Also available: [one-page resume](../resume.pdf) · [one-page policy resume](../resume-policy.pdf)</small>
 
-Peruvian economist working at the intersection of macroeconomics and political economy, combining theoretical models and structural estimation. Currently a Research Professional at CEHD at the University of Chicago.
-
----
 
 ##### Education
 
