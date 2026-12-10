@@ -26,6 +26,12 @@ Political economy and macroeconomics, especially how political instability, inst
 
 ---
 
+##### Published Papers
+
+**[Relating Cognitive Skills and Personality Traits to Economic Preferences: Decision-Making under Cognitive Shocks and Guessing](../papers/cognitive-skills-preferences/)** (with S. Feng, J.J. Heckman, Z. Yang). *Accepted, Journal of Labor Economics.* [NBER WP 35526](https://www.nber.org/papers/w35526) · [BFI WP 2026-103](https://bfi.uchicago.edu/wp-content/uploads/2026/07/BFI_WP_2026-103.pdf) · [CEHD](https://cehd.uchicago.edu/wp-content/uploads/2026/03/Personality_FinalVersion-1.pdf). Featured in [*PsyPost*](https://www.psypost.org/the-gender-gap-in-risk-taking-disappears-when-economists-account-for-guessing/) (October 2026).
+
+---
+
 ##### Employment
 
 **Research Professional, Center for the Economics of Human Development** · 2025–present  
