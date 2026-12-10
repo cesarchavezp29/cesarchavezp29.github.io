@@ -33,7 +33,6 @@ Political economy and macroeconomics, especially how political instability, inst
 
 **Research Professional, Center for the Economics of Human Development** · 2025–present  
 *University of Chicago, Chicago, IL*
-- Work with Prof. James J. Heckman on early childhood skill formation and economic preferences.
 - Research examining how cognitive skills and personality traits relate to economic preferences in Chinese children, using structural modeling with CRRA and Expo-Power utility specifications.
 - Paper accepted at *Journal of Labor Economics*.
 
