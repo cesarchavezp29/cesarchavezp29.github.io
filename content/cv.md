@@ -26,28 +26,19 @@ Political economy and macroeconomics, especially how political instability, inst
 
 ---
 
-##### Research Experience
+##### Employment
 
 **Research Professional, Center for the Economics of Human Development** · 2025–present  
 *University of Chicago, Chicago, IL*
-- Research examining how cognitive skills and personality traits relate to economic preferences in Chinese children, using structural modeling with CRRA and Expo-Power utility specifications.
-- Paper accepted at *Journal of Labor Economics*.
 
 **Research Assistant, Harris School of Public Policy** · 2024–present  
 *University of Chicago, Chicago, IL*
-- Work with Prof. Christopher Blattman on gang recruitment vulnerability in Colombia.
-- Work with Prof. Martin Castillo-Quintana on game-theoretic models of extortion.
 
 **Research Professional (Pre-Doctoral Fellow)** · 2023–2024  
 *Georgetown University, McDonough School of Business, Washington, DC*
-- Worked with Prof. Amory Gethin on the political economy of social movements.
-- Developed a machine-learning classification system using DeBERTa transformers to analyze congressional bill responses to the George Floyd protests and the Women's March.
 
 **Research Analyst, Monetary and Capital Markets Department** · 2021–2023  
 *International Monetary Fund, Washington, DC*
-- Co-authored IMF Working Paper on ethnic gaps and economic growth in Peru (with G. Salinas and Z. Yuri).
-- Research on political instability and macroeconomic outcomes across 180+ countries.
-- Supported country missions to Sweden, South Africa, and Caribbean nations.
 
 **Research Assistant, Monetary and Capital Markets Department** · 2020–2021  
 *International Monetary Fund, Washington, DC*
@@ -57,12 +48,6 @@ Political economy and macroeconomics, especially how political instability, inst
 
 **Research Assistant, Centro de Investigación** · 2018–2019  
 *Universidad del Pacífico, Lima, Peru*
-
----
-
-##### Research
-
-Publications, papers under review and working papers, with their current editorial status, are on the [Research](../papers/) page. Essays are on the [Writing](../writing/) page. The [Academic CV (PDF)](../cv.pdf) has the complete list.
 
 ---
 
